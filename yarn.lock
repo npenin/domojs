@@ -1649,7 +1649,7 @@ __metadata:
     "@types/debug": "npm:4.1.12"
     "@types/ws": "npm:8.18.1"
     typescript: "npm:^5.9.3"
-    ws: "npm:8.18.3"
+    ws: "npm:8.23.0"
   languageName: unknown
   linkType: soft
 
@@ -1706,7 +1706,7 @@ __metadata:
     "@types/ws": "npm:8.18.1"
     mongodb: "npm:7.0.0"
     typescript: "npm:^5.9.3"
-    ws: "npm:8.18.3"
+    ws: "npm:8.23.0"
   languageName: unknown
   linkType: soft
 
@@ -13632,7 +13632,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ws@npm:8.18.3, ws@npm:^8.18.3":
+"ws@npm:8.23.0":
+  version: 8.23.0
+  resolution: "ws@npm:8.23.0"
+  peerDependencies:
+    bufferutil: ^4.0.1
+    utf-8-validate: ">=5.0.2"
+  peerDependenciesMeta:
+    bufferutil:
+      optional: true
+    utf-8-validate:
+      optional: true
+  checksum: 10/b9e8e16346288769bc945595e4dbb79e94f921e944e798ff7319e422efa05b10f670b2724b34729223689f4b9678e3089998392d236f10cbeccd5465a1b32c0a
+  languageName: node
+  linkType: hard
+
+"ws@npm:^8.18.3":
   version: 8.18.3
   resolution: "ws@npm:8.18.3"
   peerDependencies:
